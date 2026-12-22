@@ -1,16 +1,24 @@
 # Bench-AR
 
-**Augmented reality for public benches. Leave something behind on the place where you sat.**
+**Location-based AR for social and artistic engagement in public space.** Bachelor thesis in Expanded Realities, Hochschule Darmstadt, 2024.
 
-A public bench belongs to everyone and carries nobody's trace. Bench-AR lets you customise a real bench through your phone, with content that is intimate or meant for others. The idea draws on Michel de Certeau and the small ways people make a place their own.
-
-A personalised bench can work like a box of secrets or memories. It can also work like a social platform, but one you can only open by physically going there.
+Most benches in a city park already carry graffiti, names and old drawings. People want to leave a mark on the places they pass through. Bench-AR turns the public bench into a canvas that anyone can paint, write on or build on through their phone, without damaging it and without asking permission. What you make stays tied to that one bench.
 
 <img src="https://static.wixstatic.com/media/c708a3_97954cc8ab9c41a5b2d7bacd3a48ec5b~mv2.png" width="280" alt="A real bench painted in yellow and orange through the app">
 
 *A bench painted by a passer-by during a user test.*
 
-My bachelor thesis in Expanded Realities at Hochschule Darmstadt, 2024.
+## The idea
+
+**Who gets to shape a city?** Michel de Certeau separates the strategies of institutions, which plan the space, from the tactics of ordinary people, who quietly make it their own. Augmented reality opens a new field for such tactics. It lets people without power over a place add their own layer to it.
+
+**Why a bench.** It is one of the most ordinary objects in a city, and it is both solitary and social. People meet there, and people go there to be left alone. Walter Benjamin read the history of Paris through its arcades. This project looks for the layers of a place in something just as easy to overlook.
+
+**From artwork to authorship.** The first idea came from David Engwicht, who unfolds a throne in the middle of traffic and invites passers-by to sit on it. I wanted to place digital thrones on benches, and later to invite artists to design them. Then the focus moved to the people in the park: they should be the authors.
+
+**Private or public.** A bench can be a wall for graffiti or a place to be alone with your thoughts. The concept keeps both: a bench can be a diary only you can open, or a work that others see and answer.
+
+**"This bench."** You can only see what you left by walking back to it. This restriction is the core of the project. It makes returning a small ritual, and it turns any bench into *this* bench.
 
 ## What the prototype does
 
@@ -41,7 +49,9 @@ I tested the prototype with 10 park visitors in Frankfurt over two days in Janua
 
 **Results:** 3.6 out of 5 for the feeling of really painting on the bench. 70% would come back to see their work.
 
-**Next steps:** saving and sharing benches, and painting together.
+Asked whether they would share their work or keep it private, half answered that it depends on what they paint or write. They were already imagining the bench as a place for something personal.
+
+**Next steps:** saving a bench and returning to it, choosing between private and public, and painting together. These are part of the concept and not yet in the prototype.
 
 More on the [project page](https://imadelkhechen.wixsite.com/portfolio/s-projects-side-by-side).
 
